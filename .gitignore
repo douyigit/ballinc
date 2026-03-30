@@ -1,0 +1,21 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.env
+venv/
+ENV/
+
+# IDEs
+.vscode/
+.idea/
+
+# Local data / outputs
+test_results.txt
+test_results_epl.txt
+output/
+
+# Logs
+*.log
